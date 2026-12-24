@@ -1,0 +1,10 @@
+{
+  "name": "myapp",
+  "version": "1.0.0",
+  "description": "Simple Node.js app for DevOps Lecture 8 CI/CD pipeline",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "license": "ISC"
+}
